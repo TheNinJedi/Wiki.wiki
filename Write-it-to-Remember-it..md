@@ -1,5 +1,3 @@
-#Write_it_to_Remember_it
-
 ####There is a difference between "equal", "eql" and "=="
 
 Ruby exposes several different methods for handling equality:
