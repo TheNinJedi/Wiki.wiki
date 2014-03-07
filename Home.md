@@ -1,3 +1,3 @@
 Welcome to the Wiki wiki!
 
-[Write it to Remember it]()
+[[Write it to Remember it.]]
