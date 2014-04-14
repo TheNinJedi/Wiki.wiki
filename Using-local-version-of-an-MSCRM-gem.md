@@ -23,6 +23,8 @@ git push -u origin "branch name"
 
 **5. Alter the apps gemfile to look at your local version in stead of the gem server version.**
 ```
+# sourcing/Gemfile
+
 # gem 'pm_mscrm', '~> 0.1.5'
 gem 'pm_mscrm', path: 'tmp/pm_mscrm'
 ```
@@ -38,4 +40,11 @@ You can merge any changes to master from there. Once you are sure that they work
 ```
 cd sourcing/tmp/
 git push
+```
+
+**2. Once you do eventually merge it to master you need to remember to re-point your gemfile at the gem server.**
+```
+# sourcing/Gemfile
+
+gem 'pm_mscrm', '~> 0.1.5'
 ```
