@@ -21,13 +21,19 @@ This enables you to use git to eventually merge the changes into master in stead
 git push -u origin "branch name"
 ```
 
-**5. Do work on the app including any changes to your local gem branch.**
+**5. Alter the apps gemfile to look at your local version in stead of the gem server version.**
+```
+# gem 'pm_mscrm', '~> 0.1.5'
+gem 'pm_mscrm', path: 'tmp/pm_mscrm'
+```
 
-link_to the page i will create to outline the process of actually making changes to any of these MSCRM gems we have.
+**6. Do work on the app including any changes to your local gem branch.**
+
+####link_to the page i will create to outline the process of actually making changes to any of these MSCRM gems we have.
 
 ###When your work on the app and changes to the gem are complete:
 
-**6. Go to your local gem repo within tmp and push any changes to your remote branch.**
+**1. Go to your local gem repo within tmp and push any changes to your remote branch.**
 You can merge any changes to master from there. Once you are sure that they work. And when the time comes.
 ```
 cd sourcing/tmp/
