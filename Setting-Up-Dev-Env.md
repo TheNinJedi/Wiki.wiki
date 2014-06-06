@@ -1,4 +1,5 @@
-##Taken from [Ben Eggett's Gist](https://gist.github.com/beneggett/6602034)
+**Taken from [Ben Eggett's Gist](https://gist.github.com/beneggett/6602034)**<br/>
+**Edit this as I fine tune my OWN process and preferences.**
 
 Setting up your environment can be difficult when you're first starting with Ruby. We want to get the following installed:
 
@@ -20,16 +21,6 @@ Mac OS is the most popular platform for Ruby and Rails developers. To have a pro
   that XCode gives you access to.
 * Once XCode app is installed, go to
   Preferences > Downloads > Install Command Line Tools.
-
-#### Earlier Mac OS versions
-
-If you do not have OS X Mountain Lion, then you will need to do some more work to get the Command Line Tools installed.
-
-* [Create or Register](https://developer.apple.com/programs/register/) an Apple ID.
-  Register with the same Apple ID you use for other Apple services, such as iTunes, iCloud, and the Apple Online Store.
-* [Login](http://developer.apple.com/downloads) to the Apple Developer Portal.
-* Search for "Command Line Tools (OS X Lion) for Xcode"
-* Download and install the package.
 
 ### Homebrew
 
